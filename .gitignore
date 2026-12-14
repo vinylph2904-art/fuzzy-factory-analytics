@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.pytest_cache/
+pytest-cache-files-*/
+*.py[cod]
+/dataset/raw/
+/dataset/processed/
+
+/assets/
+/audit/
+/outputs/
+/reports/images/
+/reports/executive_summary.md
+/reports/report_en.txt
+/reports/report_vie.txt
